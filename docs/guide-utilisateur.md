@@ -145,7 +145,7 @@ stateDiagram-v2
 
 **Si vous êtes responsable.** Vous pouvez modifier une action, changer son responsable, reporter l'échéance avec un motif ou annuler l'action avec un motif.
 
-Une action est signalée en retard lorsque son échéance est dépassée alors qu'elle est À faire ou En cours. Le retard ne change pas son statut.
+Une action est signalée en retard lorsque son échéance est dépassée alors qu'elle est À faire ou En cours. Le retard ne change pas son statut et ne déclenche aucune relance automatique.
 
 Les justificatifs acceptent les mêmes formats que les preuves, avec 10 Mio par fichier, 10 fichiers par action et 100 Mio par mission.
 

@@ -18,6 +18,8 @@ WORKDIR /app
 ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 HOSTNAME=0.0.0.0 PORT=3000
 # The server never runs npm: dropping it removes its bundled dependencies from the attack surface.
 RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack
+# CVE-2026-124709: the pinned base ships OpenSSL 3.5.9-r0. Remove once the upstream image includes the fix.
+RUN apk upgrade --no-cache libcrypto3 libssl3
 COPY --from=build /app/.next/standalone ./
 COPY --from=build /app/.next/static .next/static
 USER 10001:10001
