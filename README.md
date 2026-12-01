@@ -160,6 +160,7 @@ Le projet privilégie la profondeur technique, sans prétendre à une production
 - Le déploiement passe par Helm et des scripts, sans GitOps.
 - Aucun test de charge n'a été mené à ce jour. La cible de cette version reste un faible volume.
 - Les indicateurs sont calculés par mission. Une vue consolidée multi-missions demanderait une API dédiée.
+- Une action en retard est signalée à l'écran, sans relance ni escalade automatique.
 
 ## Documentation
 
